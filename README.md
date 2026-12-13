@@ -76,7 +76,7 @@ Although the model improved predictive accuracy, its limited explanatory power s
 
 ## Project Deliverables
 
-- [Final Notebook](notebooks/olist_project_starter.ipynb)
+- [Final Notebook](notebooks/olist_delivery_analysis.ipynb)
 - [HTML Report](reports/olist_final_report.html)
 - [Final ABT](outputs/olist_final_abt.csv)
 - [Data Dictionary](outputs/olist_data_dictionary.csv)
